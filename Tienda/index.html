@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Online - Productos Destacados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Tienda Online</h1>
+        <p>¡Encuentra los mejores productos al mejor precio!</p>
+    </header>
+
+   <nav>
+    <a href="index.html">Inicio</a>
+    <a href="#">Productos</a>
+    <a href="#">Ofertas</a>
+    <a href="#">Contacto</a>
+    <a href="login.html">Inicio de sesión</a>
+</nav>
+
+
+    <main>
+        <section>
+            <h2>Productos Destacados</h2>
+            <div class="productos">
+                <article>
+                    <img src="./images/audifonos-bluetooth.jpg" alt="Producto 1">
+                    <h3>Audífonos Bluetooth</h3>
+                    <p>Sonido de alta calidad y batería de larga duración.</p>
+                    <p class="precio">$25.00</p>
+                    <button>Agregar al carrito</button>
+                </article>
+
+                <article>
+                    <img src="./images/reloj-inteligente.jpg" alt="Producto 2">
+                    <h3>Reloj Inteligente</h3>
+                    <p>Monitorea tu salud y notificaciones diarias.</p>
+                    <p class="precio">$45.00</p>
+                    <button>Agregar al carrito</button>
+                </article>
+
+                <article>
+                    <img src="./images/teclado-mecanico.jpg" alt="Producto 3">
+                    <h3>Teclado Mecánico RGB</h3>
+                    <p>Ideal para gamers y programadores.</p>
+                    <p class="precio">$60.00</p>
+                    <button>Agregar al carrito</button>
+                </article>
+            </div>
+        </section>
+        <!-- ----------------------------- -->
+         <!-- LISTAS AÑADIDAS -->
+<section>
+    <h2>Categorías</h2>
+    <ul>
+        <li>Electrónica</li>
+        <li>Accesorios</li>
+        <li>Hogar</li>
+        <li>Computación</li>
+    </ul>
+
+    <h3>Top 3 más vendidos</h3>
+    <ol>
+        <li>Reloj Inteligente</li>
+        <li>Audífonos Bluetooth</li>
+        <li>Teclado Mecánico</li>
+    </ol>
+</section>
+    </main>
+    <!-- ---------------------- -->
+     <!-- TABLA AÑADIDA -->
+<section>
+    <h2>Comparación de productos</h2>
+    <table class="tabla-productos">
+        <tr>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Garantía</th>
+            <th>Disponibilidad</th>
+        </tr>
+
+        <tr>
+            <td>Audífonos Bluetooth</td>
+            <td>$25.00</td>
+            <td>6 meses</td>
+            <td>Disponible</td>
+        </tr>
+
+        <tr>
+            <td>Reloj Inteligente</td>
+            <td>$45.00</td>
+            <td>1 año</td>
+            <td>Disponible</td>
+        </tr>
+
+        <tr>
+            <td>Teclado Mecánico RGB</td>
+            <td>$60.00</td>
+            <td>1 año</td>
+            <td>Agotado</td>
+        </tr>
+    </table>
+</section>
+<!-- ------------------------------ -->
+ <!-- FORMULARIO AÑADIDO -->
+<section>
+    <h2>Formulario de Contacto</h2>
+
+    <form id="formContacto">
+        <label>Nombre:</label>
+        <input type="text" id="nombre" required>
+
+        <label>Correo:</label>
+        <input type="email" id="correo" required>
+
+        <label>Mensaje:</label>
+        <textarea id="mensaje" rows="4" required></textarea>
+
+        <label>Producto de interés:</label>
+        <select id="producto">
+            <option>Audífonos Bluetooth</option>
+            <option>Reloj Inteligente</option>
+            <option>Teclado Mecánico RGB</option>
+        </select>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <p id="msgConfirmacion"></p>
+</section>
+    <footer>
+        <p>&copy; 2025 Tienda Online | Todos los derechos reservados</p>
+    </footer>
+    <!-- JavaScritp -->
+     <script src="script.js"></script>
+
+</body>
+</html>

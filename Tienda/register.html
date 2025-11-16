@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Tienda Online</h1>
+        <p>Crea tu cuenta para disfrutar mejores ofertas</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Ofertas</a>
+        <a href="#">Contacto</a>
+        <a href="login.html">Inicio de sesión</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Registrarse</h2>
+            <form id="formRegister" novalidate>
+                <label for="nombreReg">Nombre:</label>
+                <input type="text" id="nombreReg" required>
+
+                <label for="correoReg">Correo:</label>
+                <input type="email" id="correoReg" placeholder="ejemplo@correo.com" required>
+
+                <label for="passReg">Contraseña (mínimo 6 caracteres):</label>
+                <input type="password" id="passReg" required minlength="6">
+
+                <button type="submit">Crear cuenta</button>
+            </form>
+
+            <p id="msgRegister" style="text-align:center; margin-top:10px;"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Tienda Online | Todos los derechos reservados</p>
+    </footer>
+
+    <script src="auth.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

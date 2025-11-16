@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de sesión</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Tienda Online</h1>
+        <p>Accede a tu cuenta para comprar más rápido</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Ofertas</a>
+        <a href="#">Contacto</a>
+        <a href="login.html">Inicio de sesión</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Iniciar sesión</h2>
+            <form id="formLogin" novalidate>
+                <label for="correoLogin">Correo:</label>
+                <input type="email" id="correoLogin" placeholder="ejemplo@correo.com" required>
+
+                <label for="passLogin">Contraseña:</label>
+                <input type="password" id="passLogin" placeholder="Tu contraseña" required minlength="6">
+
+                <button type="submit">Entrar</button>
+            </form>
+
+            <p id="msgLogin" style="text-align:center; margin-top:10px;"></p>
+
+            <p style="text-align:center; margin-top:15px;">
+                ¿No tienes cuenta? <a href="register.html">Regístrate</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Tienda Online | Todos los derechos reservados</p>
+    </footer>
+
+    <script src="auth.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
